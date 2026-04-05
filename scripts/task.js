@@ -13,5 +13,20 @@
 // END class
 
 class Task{
-    
+    constructor(title, description, color, date, status, budget){
+        this.title = title;
+        this.desc = description;
+        this.color = color;
+        this.date = date;   //all these are attributes-description of object.
+        this.status = status;
+        this.budget = budget;
+    }
 }
+// methpds are how to use the object//
+
+//CRUD// 
+
+//post it creates
+//get it reads
+//put-patch it updates. put updates everything. patch updates a portion only
+//delete it deletes
