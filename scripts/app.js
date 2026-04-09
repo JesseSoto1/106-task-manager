@@ -12,6 +12,19 @@ function saveTask(){
 //log to verify//
     console.log(taskToSave);
     displayTask(taskToSave);
+    //send to server//
+    $.ajax({
+        type: "POST", //http verb: CREATE//
+        url: API,
+        data: JSON.stringify(taskToSave),// convert to String//
+        contentType: "application/json",//the label to specify that we are using json//
+        success: function(created){
+            console.log("Created", created)
+        },
+        error: function(err){
+            console.log(err);
+        }
+    })
 
 
 }
@@ -35,6 +48,26 @@ function displayTask(task){
     $(".list").append(syntax);
 
 }
+
+function modify(){
+    $.ajax({
+        type: "put",
+        url: "https://106api-b0bnggbsgnezbzcz.westus3-01.azurewebsites.net/api/tasks/2",
+        data:JSON.stringify({
+            title: "Hello from the server",
+            budget : 999999999999999,
+        }),
+        contentType: "application/json",
+        succes: function(response){
+            console.log("Updated", response);
+        },error: function(err)
+        {
+            console.log(err);
+        }
+        
+    })
+}
+
 const API = "https://106api-b0bnggbsgnezbzcz.westus3-01.azurewebsites.net/api/tasks";
 function loadTask(){
     $.ajax({
@@ -49,6 +82,8 @@ function loadTask(){
         }
     })  //async JavaScript XML//
 }
+
+
 
 function init(){
     console.log("Deployment");

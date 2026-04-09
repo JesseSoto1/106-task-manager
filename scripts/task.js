@@ -30,3 +30,14 @@ class Task{
 //get it reads
 //put-patch it updates. put updates everything. patch updates a portion only
 //delete it deletes
+
+//JSON = javaScript Object Notation works as a translation liason between multiple languges//
+//XML= "translation service"//
+
+
+//status codes//
+//100 info
+//200 connection success
+//300 redirected
+//400 client error
+//500 server error
