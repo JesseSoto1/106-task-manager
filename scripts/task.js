@@ -20,6 +20,7 @@ class Task{
         this.date = date;   //all these are attributes-description of object.
         this.status = status;
         this.budget = budget;
+        this.author = "Jesse"
     }
 }
 // methpds are how to use the object//
@@ -33,7 +34,7 @@ class Task{
 
 //JSON = javaScript Object Notation works as a translation liason between multiple languges//
 //XML= "translation service"//
-
+//API application programming interface//
 
 //status codes//
 //100 info

@@ -23,12 +23,17 @@ body {
   margin-bottom: 20px;
 }
 
+
+
 input, select, button {
   padding: 10px;
   border: 1px solid #ccc;
   border-radius: 4px;
   font-size: 1em;
   margin-top: 5px;
+}
+#selColor{
+  padding: 0px;
 }
 
 button {
@@ -41,4 +46,9 @@ button {
 
 button:hover {
   background-color: #1a237e;
+}
+
+.task{
+  border-left: 3px solid;
+  padding-left: 8px;
 }
